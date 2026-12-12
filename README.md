@@ -5,7 +5,7 @@ Features: Department + Date filters, KPI cards, 3 charts - attendance trend, att
 
 Built for: HR Managers who need to see who came, who didn't, and which department needs follow-up - without opening Excel every morning.
 
-Live dashboard: [PASTE YOUR STREAMLIT URL HERE AFTER DEPLOY]
+Live dashboard: [https://hr-attendance-dashboard-d8pf2erxaznftckj4h3svz.streamlit.app/]
 Price range: KES 25,000 - 40,000 setup
 
 How to run locally
