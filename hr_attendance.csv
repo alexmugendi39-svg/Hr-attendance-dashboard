@@ -1,0 +1,121 @@
+date,department,present,absent,total_staff
+2026-11-02,Sales,13,2,15
+2026-11-02,Operations,11,4,15
+2026-11-02,Finance,8,2,10
+2026-11-02,Customer Service,8,2,10
+2026-11-03,Sales,13,2,15
+2026-11-03,Operations,12,3,15
+2026-11-03,Finance,9,1,10
+2026-11-03,Customer Service,8,2,10
+2026-11-04,Sales,13,2,15
+2026-11-04,Operations,11,4,15
+2026-11-04,Finance,8,2,10
+2026-11-04,Customer Service,8,2,10
+2026-11-05,Sales,12,3,15
+2026-11-05,Operations,11,4,15
+2026-11-05,Finance,9,1,10
+2026-11-05,Customer Service,8,2,10
+2026-11-06,Sales,12,3,15
+2026-11-06,Operations,12,3,15
+2026-11-06,Finance,9,1,10
+2026-11-06,Customer Service,8,2,10
+2026-11-09,Sales,14,1,15
+2026-11-09,Operations,13,2,15
+2026-11-09,Finance,8,2,10
+2026-11-09,Customer Service,8,2,10
+2026-11-10,Sales,14,1,15
+2026-11-10,Operations,12,3,15
+2026-11-10,Finance,8,2,10
+2026-11-10,Customer Service,8,2,10
+2026-11-11,Sales,14,1,15
+2026-11-11,Operations,12,3,15
+2026-11-11,Finance,9,1,10
+2026-11-11,Customer Service,9,1,10
+2026-11-12,Sales,13,2,15
+2026-11-12,Operations,13,2,15
+2026-11-12,Finance,8,2,10
+2026-11-12,Customer Service,8,2,10
+2026-11-13,Sales,14,1,15
+2026-11-13,Operations,12,3,15
+2026-11-13,Finance,9,1,10
+2026-11-13,Customer Service,8,2,10
+2026-11-16,Sales,13,2,15
+2026-11-16,Operations,11,4,15
+2026-11-16,Finance,8,2,10
+2026-11-16,Customer Service,8,2,10
+2026-11-17,Sales,12,3,15
+2026-11-17,Operations,11,4,15
+2026-11-17,Finance,8,2,10
+2026-11-17,Customer Service,8,2,10
+2026-11-18,Sales,13,2,15
+2026-11-18,Operations,12,3,15
+2026-11-18,Finance,8,2,10
+2026-11-18,Customer Service,8,2,10
+2026-11-19,Sales,12,3,15
+2026-11-19,Operations,13,2,15
+2026-11-19,Finance,9,1,10
+2026-11-19,Customer Service,9,1,10
+2026-11-20,Sales,12,3,15
+2026-11-20,Operations,13,2,15
+2026-11-20,Finance,8,2,10
+2026-11-20,Customer Service,8,2,10
+2026-11-23,Sales,14,1,15
+2026-11-23,Operations,12,3,15
+2026-11-23,Finance,8,2,10
+2026-11-23,Customer Service,9,1,10
+2026-11-24,Sales,14,1,15
+2026-11-24,Operations,13,2,15
+2026-11-24,Finance,8,2,10
+2026-11-24,Customer Service,8,2,10
+2026-11-25,Sales,12,3,15
+2026-11-25,Operations,11,4,15
+2026-11-25,Finance,8,2,10
+2026-11-25,Customer Service,9,1,10
+2026-11-26,Sales,14,1,15
+2026-11-26,Operations,12,3,15
+2026-11-26,Finance,9,1,10
+2026-11-26,Customer Service,8,2,10
+2026-11-27,Sales,14,1,15
+2026-11-27,Operations,12,3,15
+2026-11-27,Finance,8,2,10
+2026-11-27,Customer Service,8,2,10
+2026-11-30,Sales,13,2,15
+2026-11-30,Operations,11,4,15
+2026-11-30,Finance,8,2,10
+2026-11-30,Customer Service,9,1,10
+2026-12-01,Sales,13,2,15
+2026-12-01,Operations,11,4,15
+2026-12-01,Finance,9,1,10
+2026-12-01,Customer Service,8,2,10
+2026-12-02,Sales,12,3,15
+2026-12-02,Operations,11,4,15
+2026-12-02,Finance,8,2,10
+2026-12-02,Customer Service,9,1,10
+2026-12-03,Sales,14,1,15
+2026-12-03,Operations,12,3,15
+2026-12-03,Finance,8,2,10
+2026-12-03,Customer Service,8,2,10
+2026-12-04,Sales,14,1,15
+2026-12-04,Operations,12,3,15
+2026-12-04,Finance,9,1,10
+2026-12-04,Customer Service,9,1,10
+2026-12-07,Sales,12,3,15
+2026-12-07,Operations,13,2,15
+2026-12-07,Finance,9,1,10
+2026-12-07,Customer Service,8,2,10
+2026-12-08,Sales,12,3,15
+2026-12-08,Operations,12,3,15
+2026-12-08,Finance,8,2,10
+2026-12-08,Customer Service,8,2,10
+2026-12-09,Sales,13,2,15
+2026-12-09,Operations,13,2,15
+2026-12-09,Finance,9,1,10
+2026-12-09,Customer Service,8,2,10
+2026-12-10,Sales,13,2,15
+2026-12-10,Operations,11,4,15
+2026-12-10,Finance,9,1,10
+2026-12-10,Customer Service,9,1,10
+2026-12-11,Sales,12,3,15
+2026-12-11,Operations,12,3,15
+2026-12-11,Finance,9,1,10
+2026-12-11,Customer Service,8,2,10
